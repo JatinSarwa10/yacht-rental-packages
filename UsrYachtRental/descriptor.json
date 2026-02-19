@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "57512af8-9fb3-417a-9214-6bf631f3405f",
+    "Name": "UsrYachtRental",
+    "Type": 1,
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrYachtRental.csproj",
+    "DependsOn": []
+  }
+}
